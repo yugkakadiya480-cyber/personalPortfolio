@@ -1,0 +1,144 @@
+body{
+    background-image: url(bg.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.logo{
+  color: purple;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+div.nav{
+  width: 100%;
+  overflow: auto;
+  display: flex;
+  justify-content: space-between;
+  
+}
+
+ul {
+  width: 230%;
+}
+span{
+  color: purple;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 45px;
+}
+
+h2 {
+  margin: 10px;
+  width: 30%;
+  font-size: 35px;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  justify-content:center;
+  display:flex;
+}
+
+ul li {
+  float: left;
+
+}
+
+ul li:last-child {
+  border-right: none;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+li a:hover{
+  color: purple;
+}
+
+
+.kim{
+  background-color:purple;
+  color: white;
+  border-radius: 9px;
+  width: 300px;
+  height: 30px;
+  margin-top: 12px;
+  margin-right: 13px;
+  cursor: pointer;
+  
+}
+ .kim:hover{
+  background-color:white;
+  color: purple;
+ }
+
+
+
+ .jung{
+  margin-left: 4px; 
+  padding: 130px; 
+  width: 100%;
+  height: 100px;
+ }
+
+ b.kanu{
+  color: purple;
+
+ }
+
+ .steeper{
+   width: 100%;
+   height: 100px;
+ }
+
+ .frt{
+  color: white;
+  background-color: purple;
+  border-radius: 6px;
+  padding: 6px;
+  width: 100px;
+  cursor: pointer;
+ }
+
+ .frt:hover{
+  background-color: white;
+  color: purple;
+ }
+
+ .fer{
+  color: purple;
+  background-color:white;
+  border-radius: 6px;
+  padding: 6px;
+  width: 100px;
+  cursor: pointer;
+ }
+ .fer:hover{
+  background-color: purple;
+  color: white;
+ }
+
+ img{
+  width: 20px;
+  height: 20px;
+  
+ }
+
+   
+ 
+
+ .kil{
+  margin-left: 125px;
+ }
+
